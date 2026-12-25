@@ -1,0 +1,7 @@
+# 运行产物（由 ./analyze.sh 生成，不入库）
+output/*
+!output/.gitkeep
+# 重复运行产生的备份
+*.bak.*
+# 临时文件
+*.tmp
